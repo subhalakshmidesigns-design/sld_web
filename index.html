@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Subhalakshmi Designs | Branding + Digital Print</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="background-glow"></div>
+    <header class="hero shell">
+      <nav class="topbar glass">
+        <div class="brand-mark">SD</div>
+        <div>
+          <p class="eyebrow">Subhalakshmi Designs</p>
+          <h1>Design. Print. Deliver.</h1>
+        </div>
+      </nav>
+
+      <section class="hero-content glass">
+        <p class="eyebrow">Full-Service Branding + Digital Printing</p>
+        <h2>Glossy visual branding with precision digital press execution.</h2>
+        <p>
+          We craft premium brand identities and produce durable, high-resolution
+          label systems for food, grains, and FMCG packaging under one roof.
+        </p>
+        <div class="cta-row">
+          <a href="#workflow" class="btn">Explore Design-to-Print Workflow</a>
+          <a href="#contact" class="btn btn-secondary">Request Production Quote</a>
+        </div>
+      </section>
+    </header>
+
+    <main class="shell content-grid">
+      <section class="panel glass" id="services">
+        <p class="eyebrow">Specialized Service Section</p>
+        <h3>Digital Press & Sticker Production</h3>
+        <div class="service-grid">
+          <article class="service-card">
+            <h4>High-Precision Black & White Digital Printing</h4>
+            <p>
+              Deep blacks, razor-sharp edges, and controlled grayscale output for
+              premium labels, industrial tags, and sticker batches.
+            </p>
+            <ul>
+              <li>High contrast + high resolution output</li>
+              <li>Smudge-resistant, durable stock options</li>
+              <li>Consistent quality for short and long runs</li>
+            </ul>
+          </article>
+
+          <article class="service-card animated-module">
+            <h4>Custom Shape Die-Cutting</h4>
+            <p>
+              Any contour, any silhouette—our die-cut workflow transforms flat
+              sticker sheets into distinctive brand shapes.
+            </p>
+            <div class="cut-animation" aria-hidden="true">
+              <span class="shape base"></span>
+              <span class="shape cutter"></span>
+            </div>
+          </article>
+
+          <article class="service-card">
+            <h4>Labeling & Packaging Integration</h4>
+            <p>
+              Link your sticker labels directly to our
+              <strong>Grains & Food Packaging</strong> design service for a seamless
+              Design-to-Print pipeline.
+            </p>
+            <a href="#workflow" class="text-link">View complete workflow →</a>
+          </article>
+        </div>
+      </section>
+
+      <section class="panel glass preview-panel">
+        <p class="eyebrow">Interactive Element</p>
+        <h3>Sticker Preview</h3>
+        <p>Hover the card to watch B&W print transform into a custom die-cut label.</p>
+        <div class="sticker-preview" tabindex="0" aria-label="Sticker preview transition card">
+          <div class="preview-face bw-face">
+            <p>MONO PRINT</p>
+            <span>1200 DPI / B&W / Press-Ready</span>
+          </div>
+          <div class="preview-face cut-face">
+            <p>DIE-CUT SHAPE</p>
+            <span>Brand contour finishing</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="panel glass" id="workflow">
+        <p class="eyebrow">Design-to-Print Workflow</p>
+        <h3>From Brand Concept to Packaging Shelf</h3>
+        <div class="workflow">
+          <div>
+            <span>01</span>
+            <p>3D Brand Identity + visual system creation</p>
+          </div>
+          <div>
+            <span>02</span>
+            <p>Sticker artwork refinement for monochrome digital press</p>
+          </div>
+          <div>
+            <span>03</span>
+            <p>Custom die-cut + labeling application mapping</p>
+          </div>
+          <div>
+            <span>04</span>
+            <p>Packaging Box Design for Millet, Grains, and FMCG lines</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="panel glass" id="contact">
+        <p class="eyebrow">Work Handling Features</p>
+        <h3>Send Production Files & Requirements</h3>
+        <form class="intake-form" action="#" method="post">
+          <label>
+            Full Name
+            <input type="text" name="name" placeholder="Your name" required />
+          </label>
+
+          <label>
+            Email Address
+            <input type="email" name="email" placeholder="you@brand.com" required />
+          </label>
+
+          <label>
+            Service Selector
+            <select name="service" required>
+              <option value="" selected disabled>Select a service</option>
+              <option>3D Brand Identity</option>
+              <option>B&W Digital Sticker Printing</option>
+              <option>Custom Die-Cut Labels</option>
+              <option>Packaging Box Design (Millet/Grains/FMCG)</option>
+            </select>
+          </label>
+
+          <label>
+            Upload Print-Ready Artwork (PDF/EPS)
+            <input
+              type="file"
+              name="artwork"
+              accept=".pdf,.eps,application/pdf,application/postscript"
+              required
+            />
+            <small>High-resolution PDF or EPS files only.</small>
+          </label>
+
+          <label>
+            Project Notes
+            <textarea
+              name="notes"
+              rows="4"
+              placeholder="Describe quantity, material finish, dimensions, and delivery timeline."
+            ></textarea>
+          </label>
+
+          <button type="submit" class="btn">Submit Project Intake</button>
+        </form>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
